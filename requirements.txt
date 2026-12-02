@@ -14,20 +14,18 @@ greenlet==3.5.6
     # via playwright
 idna==3.17
     # via requests
-markdown==3.11.3
+markdown==3.11.4
     # via -r requirements.in
-markdownify==1.2.3
+markdownify==1.2.4
     # via -r requirements.in
-playwright==1.65.1
+playwright==1.65.2
     # via -r requirements.in
 python-dotenv==1.2.4
     # via -r requirements.in
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via -r requirements.in
 requests==2.34.2
     # via -r requirements.in
-six==1.17.0
-    # via markdownify
 soupsieve==4.0
     # via beautifulsoup4
 typing-extensions==4.15.0
