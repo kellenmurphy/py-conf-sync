@@ -18,7 +18,7 @@ markdown==3.11.4
     # via -r requirements.in
 markdownify==1.2.4
     # via -r requirements.in
-playwright==1.65.2
+playwright==1.65.3
     # via -r requirements.in
 python-dotenv==1.2.4
     # via -r requirements.in
