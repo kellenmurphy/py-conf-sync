@@ -3,4 +3,4 @@ markdownify>=1.2.4
 markdown>=3.11.4
 python-dotenv>=1.2.4
 PyYAML>=6.0.4
-playwright>=1.65.2
+playwright>=1.65.3
